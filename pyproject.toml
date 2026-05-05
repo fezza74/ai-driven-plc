@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "virtual-plc-runtime"
+version = "0.1.0"
+description = "Runtime PLC virtuale con Modbus, mini linguaggio ST e HMI web."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Gianni Fezza" }
+]
+keywords = ["plc", "modbus", "hmi", "automation", "virtual plc"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+  "Topic :: System :: Monitoring",
+]
+
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pymodbus",
+  "jinja2",
+]
+
+[project.urls]
+Homepage = "https://github.com/fezza74/virtual-plc-runtime"
+Repository = "https://github.com/fezza74/virtual-plc-runtime"
+
+[project.scripts]
+plc-virtual-hmi = "plc_virtual.hmi.app:main"

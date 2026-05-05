@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual PLC HMI</title>
+
+    <script src="/static/js/hmi_control.js"></script>
+
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .coil-box { margin-bottom: 20px; }
+        .coil {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            margin: 5px;
+            border-radius: 8px;
+            text-align: center;
+            line-height: 60px;
+            font-weight: bold;
+            color: white;
+        }
+        .on { background: #4CAF50; }
+        .off { background: #888; }
+        .reg-box { margin-top: 20px; }
+    </style>
+</head>
+
+<body>
+    <h1>Virtual PLC HMI</h1>
+
+    <h2>Coils</h2>
+    <div id="coils"></div>
+
+    <h2>Registers</h2>
+    <div id="registers"></div>
+
+    <script>
+        refreshState();
+        setInterval(refreshState, 500);
+    </script>
+</body>
+</html>
